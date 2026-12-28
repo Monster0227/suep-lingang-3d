@@ -9,3 +9,5 @@ Suggested attribution: [SUEP Lingang Campus 3D](https://github.com/Monster0227/s
 Third-party assets retain their respective terms. Poly Haven assets are CC0. This license does not grant rights to third-party trademarks or imply endorsement by the university.
 
 The [GLB models](models/LICENSE.md) are shared under CC BY-NC 4.0. The [Python tool](tools/LICENSE) uses the MIT license.
+
+The MP4 film and its soundtrack are excluded from the licenses above. No license for redistribution of the film or its audio is granted here.

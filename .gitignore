@@ -7,3 +7,7 @@ __pycache__/
 *.glb
 !models/stair.glb
 !models/gym.glb
+
+!models/arch.glb
+!models/courts.glb
+!video/lingang-campus.mp4

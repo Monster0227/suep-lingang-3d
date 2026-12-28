@@ -5,3 +5,5 @@
 SHA256SUMS
 __pycache__/
 *.glb
+!models/stair.glb
+!models/gym.glb

@@ -7,3 +7,5 @@ The original rendered preview images and README published in this repository are
 Suggested attribution: [SUEP Lingang Campus 3D](https://github.com/Monster0227/suep-lingang-3d) by Monster0227, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Indicate any changes.
 
 Third-party assets retain their respective terms. Poly Haven assets are CC0. This license does not grant rights to third-party trademarks or imply endorsement by the university.
+
+The [GLB models](models/LICENSE.md) are shared under CC BY-NC 4.0. The [Python tool](tools/LICENSE) uses the MIT license.

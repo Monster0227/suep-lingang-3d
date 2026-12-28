@@ -2,7 +2,7 @@
 
 Copyright © Monster0227
 
-The original rendered preview images and documentation published in this repository are licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). The [full legal text](https://creativecommons.org/licenses/by/4.0/legalcode) governs reuse.
+The original rendered preview images and README published in this repository are licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). The [full legal text](https://creativecommons.org/licenses/by/4.0/legalcode) governs reuse.
 
 Suggested attribution: [SUEP Lingang Campus 3D](https://github.com/Monster0227/suep-lingang-3d) by Monster0227, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Indicate any changes.
 

@@ -1,0 +1,7 @@
+*.blend*
+*.mp4
+*.private-audit/
+*-private.csv
+SHA256SUMS
+__pycache__/
+*.glb

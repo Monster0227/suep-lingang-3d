@@ -33,6 +33,24 @@
 
 标记用于辨认本项目的模型分组。区域表不代表校方正式楼号，也不代表可公开导出的对象清单。
 
+## 下载与试用
+
+[分区清理脚本](tools/campus_share.py) 采用 [MIT 许可](tools/LICENSE)。在 Blender 5.3 的「脚本」工作区打开 Python 文件，按以下顺序操作。
+
+1. 将单场景工程另存为 `campus.share-work.blend`。大工程建议先把要分享的构件追加到空场景，再另存。保持 `CLEAN = False` 运行，查看旁边的 `campus.share-work.private-audit` 文件夹。两份 CSV 分别记录集合与贴图路径，切勿上传。
+2. 新建只含已检查网格的集合，例如「外立面示例」。保存副本。将脚本顶部改为下列配置，保持末尾导出行被注释，切到物体模式运行。
+
+```python
+CLEAN = True
+AREA = "体育区"
+COLLECTIONS = {"外立面示例"}
+APPROVED_IMAGES = set()
+```
+
+3. **清理会在内存中删除所有原对象和集合**，只重建指定集合及子集合内通过检查的可见静态网格。区域名仅用于标注，实际范围取决于集合。脚本排除隐藏项、关键词命中项、实例及多数修改器，烘焙当前帧世界变换，按 `Campus_Building_001` 编号，递归清理孤立数据。仍有用户或假用户的数据可能留在工作文件中。
+4. 检查几何、位置与材质。脚本保留世界坐标，若需隐藏原位置，请事先将整个分区平移到局部原点。贴图默认全部排除。确认再分发授权、文件内容和元数据后，可在 `APPROVED_IMAGES` 中填写图像数据块名称。仅支持直接连入主 Principled BSDF 基础色、粗糙度和金属度的普通文件贴图。分块和序列路径需逐项核查。
+5. 不保存清理结果，重新打开清理前的副本，使用相同配置并取消第 08 节最后一行的注释，运行后在副本旁得到 `Campus_体育区.glb`。重导入空场景复核后，仅分享审核过的 GLB。关键词无法识别已合并进同一网格的敏感部分，也无法判断版权归属。
+
 ## 参考与使用范围
 
 校区布局、体育馆和花台参考[临港地区公示图纸](https://www.lingang.gov.cn/upload/1/cms/content/editor/1698306381394.pdf)、[校方航拍](https://www.shiep.edu.cn/f6/c6/c6407a259782/page.htm)和[校园照片](https://www.shiep.edu.cn/2b/dc/c4977a273372/page.htm)。连廊另参考现场夜景照片。图片仅作建模参考，仓库预览均为模型渲染。
@@ -41,7 +59,7 @@
 
 ## 许可与署名
 
-本仓库公开的原创预览图与文字采用 [CC BY 4.0](LICENSE.md)。欢迎修改和再发布，请注明作者、项目链接、许可证及所做改动。学校名称用于标明建模对象，项目未经校方官方认证。
+本仓库公开的原创预览图与首页文字采用 [CC BY 4.0](LICENSE.md)。欢迎修改和再发布，请注明作者、项目链接、许可证及所做改动。学校名称用于标明建模对象，项目未经校方官方认证。
 
 地表与天空使用 Poly Haven 的 [CC0 素材](https://polyhaven.com/license)，包括 [Leafy Grass](https://polyhaven.com/a/leafy_grass)、[Clean Asphalt](https://polyhaven.com/a/clean_asphalt)、[Concrete Pavement 02](https://polyhaven.com/a/concrete_pavement_02)、[Industrial Sunset](https://polyhaven.com/a/industrial_sunset_puresky) 和 [Kloppenheim 06](https://polyhaven.com/a/kloppenheim_06_puresky)。
 
